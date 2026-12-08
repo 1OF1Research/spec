@@ -10,7 +10,7 @@ The licences in this repository (CC BY 4.0 for the specifications, Apache 2.0 fo
 - refer to the NOMOS Protocol, NOMOS specifications and Computable Authority by name in articles, research, teaching and documentation;
 - name the specification you implement in your product's documentation.
 
-**Ask first (hello@nomosprotocol.com) before:**
+**Ask first (allan@nomosprotocol.com) before:**
 
 - using NOMOS Protocol or Computable Authority in the name of a product, service, company, package or domain;
 - using either name or logo in a way that suggests SafeHaven LLC made, endorses or certifies your product;
